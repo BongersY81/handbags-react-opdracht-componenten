@@ -1,4 +1,4 @@
-import './App.css'
+import "./App.css"
 import Button from "./components/Button.jsx";
 import bag1 from "./assets/screenshots/bag_1.png"
 import bag2 from "./assets/screenshots/bag_2.png"
@@ -22,28 +22,28 @@ function App() {
                 <Product
                     label="Best Seller"
                     image={bag1}
-                    imageAlt={bag1}
+                    imageAlt="bag1"
                     nameOfBag="The Handy Bag"
                     price="€400,-"
                 />
                 <Product
                     label="Best Seller"
                     image={bag2}
-                    imageAlt={bag2}
+                    imageAlt="bag2"
                     nameOfBag="The stylish bag"
                     price="€250,-"
                 />
                 <Product
                     label="New collection"
                     image={bag3}
-                    imageAlt={bag3}
+                    imageAlt="bag3"
                     nameOfBag="The Simple bag"
                     price="€300,-"
                 />
                 <Product
                     label="New collection"
                     image={bag4}
-                    imageAlt={bag4}
+                    imageAlt="bag4"
                     nameOfBag="The trendy Bag"
                     price="€150,-"
                 />
